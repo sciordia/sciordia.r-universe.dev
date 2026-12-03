@@ -2,5 +2,10 @@
   {
     "package": "rlist",
     "url": "https://github.com/sciordia/rlist"
+  },
+  {
+    "package": "authlas",
+    "url": "https://github.com/sciordia/authlas",
+    "branch": "*release"
   }
 ]
